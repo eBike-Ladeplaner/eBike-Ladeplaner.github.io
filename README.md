@@ -12,7 +12,7 @@ Eine Webseite, die eine schaltbare Steckdose (Shelly oder Tasmota) für das Lade
 
 **iPhone:** Die Seite in Safari öffnen, *Teilen → Zum Home-Bildschirm*, dann einmal über das Symbol öffnen, solange du Internet hast. Danach öffnet sie auch ohne Internet, z. B. im WLAN der Steckdose.
 
-**Android:** Die Seite in Chrome oder Samsung Internet öffnen, Menü (drei Punkte) → **Zum Startbildschirm hinzufügen** oder **App installieren**, dann einmal über das Symbol öffnen. Die Seite zeigt dafür selbst eine Karte (iPhone: „Teilen-Fenster öffnen“, Android: „Installieren“). Weggeklickt? Ganz unten auf der Seite holt der Link „Zum Home-/Startbildschirm hinzufügen“ sie zurück.
+**Android:** Die Seite in Chrome oder Samsung Internet öffnen, Menü (drei Punkte) → **Zum Startbildschirm hinzufügen** oder **App installieren**, dann einmal über das Symbol öffnen. Die Seite zeigt dafür selbst eine Karte (iPhone: eine Anleitung in drei Schritten, Android: „Installieren“). Weggeklickt? Ganz unten auf der Seite holt der Link „Zum Home-/Startbildschirm hinzufügen“ sie zurück.
 
 ### Steckdose
 
@@ -50,7 +50,7 @@ A web page that controls a switchable smart plug (Shelly or Tasmota) for chargin
 
 **iPhone:** Open the page in Safari, *Share → Add to Home Screen*, then open it once from the icon while you have internet. After that it also opens without internet, e.g. on the plug's Wi-Fi.
 
-**Android:** Open the page in Chrome or Samsung Internet, menu (three dots) → **Add to Home screen** or **Install app**, then open it once from the icon. The page shows a card for this itself (iPhone: "Teilen-Fenster öffnen", Android: "Installieren"). Dismissed it? The link "Add to Home Screen" at the very bottom of the page brings it back.
+**Android:** Open the page in Chrome or Samsung Internet, menu (three dots) → **Add to Home screen** or **Install app**, then open it once from the icon. The page shows a card for this itself (iPhone: a three-step guide, Android: "Installieren"). Dismissed it? The link "Add to Home Screen" at the very bottom of the page brings it back.
 
 ### Smart plug
 
