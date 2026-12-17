@@ -20,7 +20,7 @@ Auf der Seite wählst du unter „Steckdose“ **Shelly** oder **Tasmota** und t
 
 ### Bedienung in Kürze
 
-- Ladestand eintragen (die Temperatur trägt die Seite meist selbst ein) und **Ladevorgang starten** tippen. Bei Shelly zeigt die Steckdose danach eine kleine Antwortseite (Start mit Bereich und Uhrzeit, oder eine Fehlermeldung). Bei Tasmota erscheint etwa 2 Sekunden ein kleines Fenster, das den Befehl schickt und sich selbst schließt. Endet die Ladung nicht am selben Tag, steht „fertig morgen gegen …“.
+- Ladestand eintragen (die Temperatur trägt die Seite meist selbst ein). Lädst du den Akku gleich nach einer Fahrt, solange er noch warm ist, schalte „Direkt nach der Fahrt“ ein: Solche Ladungen lernt die Seite getrennt. Dann **Ladevorgang starten** tippen. Bei Shelly zeigt die Steckdose danach eine kleine Antwortseite (Start mit Bereich und Uhrzeit, oder eine Fehlermeldung). Bei Tasmota erscheint etwa 2 Sekunden ein kleines Fenster, das den Befehl schickt und sich selbst schließt. Endet die Ladung nicht am selben Tag, steht „fertig morgen gegen …“.
 - Nach dem Laden oben auf **Eintragen** tippen und im Pop-up den erreichten Ladestand eintragen (vom Bosch-Display). Erst dann lernt die Seite aus dieser Ladung. Liegt der Wert mehr als 20 Prozentpunkte unter dem Ziel, fragt die Seite nach.
 - **Profile:** Oben rechts wählst du das Profil. Jedes Profil ist eine Steckdose mit einem Akku und einem Ladegerät. Weitere legst du mit „+ Profil hinzufügen“ an, umbenennen und löschen geht über „Profil bearbeiten …“ in der Auswahl. Mehrere Profile können gleichzeitig laden.
 - **Startprofil:** Gibt es noch kein Profil, legt die Seite beim Öffnen „Steckdose 1“ an. Das letzte Profil lässt sich nicht löschen.
@@ -58,7 +58,7 @@ On the page, choose **Shelly** or **Tasmota** under "Steckdose" (socket) and ent
 
 ### Quick usage
 
-- Enter the charge level (the page usually fills in the temperature itself) and tap **Ladevorgang starten** (start charging). With Shelly the plug then shows a small reply page (start with range and time, or an error message). With Tasmota a small window appears for about 2 seconds, sends the command and closes by itself. If the charge does not end on the same day, the page says "done tomorrow around …".
+- Enter the charge level (the page usually fills in the temperature itself). If you charge the battery right after a ride while it is still warm, switch on "Direkt nach der Fahrt" (right after the ride): the page learns such charges separately. Then tap **Ladevorgang starten** (start charging). With Shelly the plug then shows a small reply page (start with range and time, or an error message). With Tasmota a small window appears for about 2 seconds, sends the command and closes by itself. If the charge does not end on the same day, the page says "done tomorrow around …".
 - After charging, tap **Eintragen** (enter) at the top and enter the reached charge level in the pop-up (from the Bosch display). Only then does the page learn from that charge. If the value is more than 20 percentage points below the target, the page asks for confirmation.
 - **Profiles:** Choose the profile at the top right. Each profile is one plug with one battery and one charger. Add more with "+ Profil hinzufügen" (add profile); rename and delete via "Profil bearbeiten …" (edit profile) in the selector. Several profiles can charge at the same time.
 - **Start profile:** If there is no profile yet, the page creates "Steckdose 1" on opening. The last profile cannot be deleted.
